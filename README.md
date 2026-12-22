@@ -82,4 +82,33 @@ Every solution will include:
 
 ---
 
+
+## 📊 LeetCode Progress Dashboard
+
+<!-- AUTO-PROGRESS-START -->
+
+| Metric | Progress |
+|:---|:---|
+| Total Problems Solved | 0 |
+| Easy | 0 |
+| Medium | 0 |
+| Hard | 0 |
+
+### 📚 Topic-wise Progress
+
+| Topic | Problems Solved |
+|:---|:---:|
+| Arrays | 0 |
+| Strings | 0 |
+| HashMap | 0 |
+| Two Pointers | 0 |
+| Binary Search | 0 |
+| Linked List | 0 |
+| Stack & Queue | 0 |
+| Recursion | 0 |
+| Trees | 0 |
+| Graphs | 0 |
+| Dynamic Programming | 0 |
+
+<!-- AUTO-PROGRESS-END -->
 **Consistency over perfection. Learning one problem at a time!**
