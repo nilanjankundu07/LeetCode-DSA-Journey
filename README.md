@@ -89,7 +89,7 @@ Every solution will include:
 
 | Metric | Progress |
 |:---|:---|
-| Total Problems Solved | 0 |
+| Total Problems Solved | 6 |
 | Easy | 0 |
 | Medium | 0 |
 | Hard | 0 |
@@ -98,12 +98,12 @@ Every solution will include:
 
 | Topic | Problems Solved |
 |:---|:---:|
-| Arrays | 0 |
-| Strings | 0 |
+| Arrays | 2 |
+| Strings | 2 |
 | HashMap | 0 |
 | Two Pointers | 0 |
-| Binary Search | 0 |
-| Linked List | 0 |
+| Binary Search | 1 |
+| Linked List | 1 |
 | Stack & Queue | 0 |
 | Recursion | 0 |
 | Trees | 0 |
