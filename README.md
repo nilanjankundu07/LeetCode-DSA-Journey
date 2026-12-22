@@ -24,14 +24,25 @@ This repository contains my solutions to LeetCode problems, implemented primaril
 | Graphs | BFS, DFS and graph algorithms |
 | Dynamic Programming | Memoization and tabulation |
 
-## 📊 Problem-Solving Progress
+## 📊 Progress Tracker
 
-| Difficulty | Problems Solved |
-|---|---:|
-| Easy | 0 |
-| Medium | 0 |
-| Hard | 0 |
-| **Total** | **0** |
+| Difficulty | Solved |
+|------------|--------|
+| Easy       | 2      |
+| Medium     | 3      |
+| Hard       | 1      |
+| **Total**  | **6**  |
+
+## ✅ Solved Problems
+
+| # | Problem | Topic | Difficulty |
+|---|---------|-------|------------|
+| 1 | Two Sum | Array, Hash Map | Easy |
+| 2 | Add Two Numbers | Linked List | Medium |
+| 3 | Longest Substring Without Repeating Characters | String, Sliding Window | Medium |
+| 4 | Median of Two Sorted Arrays | Binary Search | Hard |
+| 5 | Longest Palindromic Substring | String | Medium |
+| 88 | Merge Sorted Array | Array, Two Pointers | Easy |
 
 ## 📁 Repository Structure
 
