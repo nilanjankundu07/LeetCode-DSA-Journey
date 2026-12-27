@@ -1,14 +1,15 @@
-# LeetCode DSA Journey 🚀
+
+# LeetCode DSA Journey
 
 Welcome to my Data Structures and Algorithms practice repository!
 
 This repository contains my solutions to LeetCode problems, implemented primarily in Python. My goal is to strengthen my problem-solving skills, understand core DSA concepts, and prepare for technical interviews.
 
-## 🛠️ Language Used
+## Language Used
 
 - Python 3
 
-## 📚 Topics Covered
+## Topics Covered
 
 | Topic | Description |
 |---|---|
@@ -23,28 +24,33 @@ This repository contains my solutions to LeetCode problems, implemented primaril
 | Trees | Binary trees and BST |
 | Graphs | BFS, DFS and graph algorithms |
 | Dynamic Programming | Memoization and tabulation |
+| Math | Mathematical operations and number problems |
 
-## 📊 Progress Tracker
+## Progress Tracker
 
 | Difficulty | Solved |
-|------------|--------|
-| Easy       | 2      |
-| Medium     | 3      |
-| Hard       | 1      |
-| **Total**  | **6**  |
+|---|---:|
+| Easy | 3 |
+| Medium | 6 |
+| Hard | 1 |
+| **Total** | **10** |
 
-## ✅ Solved Problems
+## Solved Problems
 
 | # | Problem | Topic | Difficulty |
-|---|---------|-------|------------|
-| 1 | Two Sum | Array, Hash Map | Easy |
-| 2 | Add Two Numbers | Linked List | Medium |
-| 3 | Longest Substring Without Repeating Characters | String, Sliding Window | Medium |
-| 4 | Median of Two Sorted Arrays | Binary Search | Hard |
-| 5 | Longest Palindromic Substring | String | Medium |
-| 88 | Merge Sorted Array | Array, Two Pointers | Easy |
+|---:|---|---|---|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Array, Hash Map | Easy |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Linked List | Medium |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | String, Sliding Window | Medium |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Binary Search | Hard |
+| 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | String | Medium |
+| 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | String | Medium |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math | Medium |
+| 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | String | Medium |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Math | Easy |
+| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Array, Two Pointers | Easy |
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 LeetCode-DSA-Journey/
@@ -58,10 +64,11 @@ LeetCode-DSA-Journey/
 ├── 08-Recursion/
 ├── 09-Trees/
 ├── 10-Graphs/
-└── 11-Dynamic-Programming/
+├── 11-Dynamic-Programming/
+└── 12-Math/
 ```
 
-## 🎯 My Goals
+## My Goals
 
 - Solve LeetCode problems consistently.
 - Improve logical thinking and coding skills.
@@ -69,7 +76,7 @@ LeetCode-DSA-Journey/
 - Understand time and space complexity.
 - Prepare for software development interviews.
 
-## 📝 Solution Format
+## Solution Format
 
 Every solution will include:
 
@@ -82,4 +89,4 @@ Every solution will include:
 
 ---
 
- one problem at a time!**
+One problem at a time!
